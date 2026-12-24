@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Reaction</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Bubble Reaction</h1>
+        <div class="stats">
+            <p>Player: <b id="playerDisplay">Guest</b></p>
+            <p>Popped: <b id="score">0</b></p>
+            <p>Best: <b id="highScore">0</b></p>
+            <p>Level: <b id="levelName">Easy</b></p>
+            <p>On screen: <b id="count">0</b>/10</p>
+            <p>Time: <b id="time">60</b>s</p>
+        </div>
+    </header>
+
+    <main id="game"></main>
+
+    <section id="panel">
+        <h2 id="message">How fast are you?</h2>
+        <p id="subMessage">Pop the bubbles before 10 fill the screen!</p>
+        <p id="bestRecord" class="best-badge">Best Score: 0</p>
+        <input id="player" placeholder="Your name" />
+        <select id="level">
+            <option value="1">Easy</option>
+            <option value="1.5">Medium</option>
+            <option value="2">Hard</option>
+            <option value="2.6">Insane</option>
+            <option value="3.2">Extreme</option>
+        </select>
+        <button id="start">Start game</button>
+    </section>
+
+    <script src="./app.js"></script>
+</body>
+</html>
