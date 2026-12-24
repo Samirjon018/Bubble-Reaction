@@ -9,6 +9,11 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Storage](https://img.shields.io/badge/localStorage-Persistent-7C3AED?style=for-the-badge)
 
+<br>
+
+<!-- Main preview image (replace with your screenshot path or URL) -->
+<img src="./assets/preview.png" alt="Bubble Reaction gameplay preview" width="820" />
+
 </div>
 
 ---
@@ -20,6 +25,16 @@
 - 📊 **Real-Time HUD** — Tracks player name, popped bubbles, best score, active level, on-screen count (`0/10`), and timer.
 - 🔊 **Smart Audio Fallback** — Uses `pop.mp3` when present, with a zero-dependency **Web Audio API** pop synthesizer built in.
 - 🎨 **Reactive Visual States** — Glassmorphic header, radial-gradient bubbles, spring-like spawn animation, and win/lose backdrop shifts.
+
+---
+
+## 🖼️ Screenshots
+
+| Start / Game Over Panel | Active Gameplay | Victory / Lose State |
+| :---: | :---: | :---: |
+| <img src="./assets/panel.png" alt="Start and summary panel" width="260" /> | <img src="./assets/gameplay.png" alt="Popping bubbles on screen" width="260" /> | <img src="./assets/result.png" alt="Win or lose state screen" width="260" /> |
+
+> **Tip:** Create an `assets/` folder next to `index.html` and save your images as `preview.png`, `panel.png`, `gameplay.png`, and `result.png` (or paste direct image URLs).
 
 ---
 
@@ -38,6 +53,11 @@
 
 ```text
 bubble-reaction/
-├── index.html   # Semantic layout, HUD stats, and modal panel
-├── style.css    # Theme, glassmorphism, gradients, and animations
-└── app.js       # Game state, timers, Web Audio API, and storage
+├── assets/
+│   ├── preview.png    # README hero screenshot
+│   ├── panel.png      # Start/end modal screenshot
+│   ├── gameplay.png   # Mid-game screenshot
+│   └── result.png     # Win/lose screen screenshot
+├── index.html         # Semantic layout, HUD stats, and modal panel
+├── style.css          # Theme, glassmorphism, gradients, and animations
+└── app.js             # Game state, timers, Web Audio API, and storage
