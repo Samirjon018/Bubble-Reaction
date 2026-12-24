@@ -1,19 +1,43 @@
-# Bubble Reaction
+<div align="center">
 
-A fast-paced browser reaction game. Pop the colorful bubbles that appear on the screen within 60 seconds — if 10 bubbles pile up on the screen at once, the game is over.
+# 🫧 Bubble Reaction
 
-## Features
+**A fast-paced browser reaction game — pop fast, beat the clock, keep the screen clear.**
 
-- **5 Difficulty Levels:** `Easy`, `Medium`, `Hard`, `Insane`, and `Extreme`.
-- **High Score (`localStorage`):** Saves your best score in the browser (`bubbleReactionHighScore`).
-- **Live Stats:** Tracks player name, popped bubbles, best score, current level, bubbles on screen (`0/10`), and remaining time.
-- **Sound Effects:** Plays `pop.mp3` if available, with a built-in **Web Audio API** fallback pop sound.
-- **Win / Lose Feedback:** Smooth green or red background transitions and a summary panel at the end of each round.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Storage](https://img.shields.io/badge/localStorage-Persistent-7C3AED?style=for-the-badge)
 
-## Project Structure
+</div>
+
+---
+
+## ✨ Highlights
+
+- 🎯 **5 Difficulty Modes** — `Easy`, `Medium`, `Hard`, `Insane`, and `Extreme` speed multipliers.
+- 🏆 **Persistent High Score** — Automatically saves your best run using `localStorage` (`bubbleReactionHighScore`).
+- 📊 **Real-Time HUD** — Tracks player name, popped bubbles, best score, active level, on-screen count (`0/10`), and timer.
+- 🔊 **Smart Audio Fallback** — Uses `pop.mp3` when present, with a zero-dependency **Web Audio API** pop synthesizer built in.
+- 🎨 **Reactive Visual States** — Glassmorphic header, radial-gradient bubbles, spring-like spawn animation, and win/lose backdrop shifts.
+
+---
+
+## 🕹️ How to Play
+
+| Mechanic | Details |
+| :--- | :--- |
+| **Objective** | Click/tap bubbles to pop them and score as high as possible within **60 seconds**. |
+| **Victory** | Reach `0s` on the timer while keeping active bubbles below **10**. |
+| **Game Over** | Allow **10 bubbles** to remain on screen at the same time. |
+| **Scaling Speed** | Spawn delay tightens from `1200ms` down to `700ms`, scaled by the selected difficulty. |
+
+---
+
+## 📁 Project Structure
 
 ```text
 bubble-reaction/
-├── index.html   # Page layout, stats bar, and start/end panel
-├── style.css    # Styling, gradients, and bubble animations
-└── app.js       # Game loop, timers, audio, and localStorage logic
+├── index.html   # Semantic layout, HUD stats, and modal panel
+├── style.css    # Theme, glassmorphism, gradients, and animations
+└── app.js       # Game state, timers, Web Audio API, and storage
